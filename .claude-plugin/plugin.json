@@ -1,0 +1,10 @@
+{
+  "name": "paid-ads-os-plugin",
+  "description": "6 paid ads skills: hook writer, ad variations, competitor teardown, creative breakdown, fatigue detector, brief builder. Built for the Paid Ads Operating System workshop.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Jason Condie",
+    "email": "jdcondie@gmail.com"
+  },
+  "homepage": "https://github.com/jdcondie/paid-ads-os-plugin"
+}
