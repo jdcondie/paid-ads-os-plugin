@@ -25,6 +25,12 @@ https://github.com/jdcondie/paid-ads-os-plugin
 3. Sync → Install
 4. Open a Cowork chat. Type `/` to see the slash commands.
 
+## Going further
+
+These 6 skills are the free tier. The paid **Meta Ads Pack** runs 24 skills across two tiers: 16 decision frameworks with hard numeric thresholds for audits, scaling, Advantage+, saturation and retargeting, plus 7 Graph API runbooks that pause bleeding ad sets, deploy campaigns from a manifest, and generate a CAPI implementation.
+
+More at [jaycondie.com](https://jaycondie.com).
+
 ## License
 
 MIT.
